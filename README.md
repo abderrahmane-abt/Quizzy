@@ -30,7 +30,7 @@ Project just started — currently includes the home page and a test quiz exampl
 
 ## 👥 Contributors
  
-- **ANASS X**  
+- **ANASS-elma**  
 - **HAMZA X**
 - **ABOUTALIB ABDERRAHMANE** 
 
