@@ -1,58 +1,62 @@
-🧠 Quizzyy
+# 🧠 Quizzyy 🎮
 
-Quizzyy is a fun and educational quiz app that lets users test their knowledge across multiple categories such as Maths, English, Arabic, Islamic Education, Gaming, and Sports — each with different difficulty levels.
+**Quizzyy** is a fun & educational quiz app where you can **challenge your brain** across multiple categories: **Maths**, **English**, **Arabic**, **Islamic Education**, **Gaming**, and **Sports**.
 
-🎮 Currently, only Gaming & Sports (Easy level) are playable in this pre-release. Other categories and levels are under development.
+🟠 **Currently playable:** Only **Gaming & Sports (Easy level)** — everything else is **coming soon**!
 
-📱 Features
+---
 
-Choose from various categories to play quizzes.
+## 📱 Features ✨
 
-Displays results showing how many answers were correct and incorrect.
+- 🏆 **Multiple Categories**: Gaming, Sports, and more!  
+- ✅ **Results & Feedback**: See how many answers you got right and get short feedback (e.g., *“Not bad!”*, *“Excellent!”*).  
+- 🎨 **Clean Orange-themed UI**: Easy to navigate and visually fun.  
+- ⚙️ **Home & Settings**:  
+  - *Start*: Choose a category to play (WIP)  
+  - *Settings*: Change app preferences and language (partial support)  
 
-Provides short feedback comments (e.g., “Not bad!”, “Excellent!”).
+---
 
-Clean home page with Start, Settings.
+## 🚧 Current Status ⚠️
 
-Settings: change app preferences and language (partial support).
+- Pre-release: **v1.0-beta**  
+- Fully playable: **Gaming & Sports (Easy level)**  
+- Known issues: Some text may not update correctly when switching **Arabic ↔ English**  
+- WIP: Other categories, difficulty levels, full language support  
 
-Categories: choose a category to play (WIP).
+---
 
-🛠 Built With
+## 🌱 Future Plans 🚀
 
-Languages: Java, Kotlin
+- Finish all levels in all categories  
+- Improve language switching & add **French support**  
+- Add hints, scoring, and leaderboards  
+- Polish UI, animations, and gameplay experience  
 
-Game Engines / Tools: Android Studio, Flutter (for experiments)
+---
 
-🚧 Current Status
+## 🛠 Built With 🛠
 
-Pre-release version: v1.0-beta
+- **Languages:** Java  
+- **Tools:** Android Studio
 
-Fully playable: Gaming & Sports (Easy level)
+---
 
-Known issues: some text may not update correctly when switching Arabic ↔ English
+## 👥 Contributors 💡
 
-WIP: Other categories, difficulty levels, and full language handling
+- **ANASS-elma**  
+- **HAMZAkhay-i**  
+- **ABOUTALIB ABDERRAHMANE** “Moorix101”  
 
-🌱 Future Plans
+---
 
-Finish all levels in all categories
+## 📥 Download APK
 
-Improve language handling and add French support
+[![Download APK](https://img.shields.io/badge/Download-APK-orange?style=for-the-badge)](https://github.com/Moorix101/Quizzy/releases/tag/v1.0-pre)  
 
-Add hints, scoring, and leaderboards
+---
 
-Polish UI and animations
+## 📄 License
 
-👥 Contributors
-
-ANASS-elma
-
-HAMZAkhay-i
-
-ABOUTALIB ABDERRAHMANE “Moorix101”
-
-📄 License
-
-This project is for educational and collaborative purposes.
+This project is for **educational and collaborative purposes**.  
 All rights reserved by the contributors.
