@@ -1,50 +1,58 @@
-# 🧠 Quizzy
+🧠 Quizzyy
 
-**Quizzy** is a fun and educational quiz app that lets users test their knowledge across multiple categories such as **Maths**, **English**, **Arabic**, **Islamic Education**, **Gaming**, and **Sports** — each with different difficulty levels.
+Quizzyy is a fun and educational quiz app that lets users test their knowledge across multiple categories such as Maths, English, Arabic, Islamic Education, Gaming, and Sports — each with different difficulty levels.
 
----
+🎮 Currently, only Gaming & Sports (Easy level) are playable in this pre-release. Other categories and levels are under development.
 
-## 📱 Features
+📱 Features
 
-- Choose from various categories to play quizzes.  
-- Displays results showing how many answers were correct and incorrect.  
-- Provides short feedback comments (e.g., *“Not bad!”*, *“Excellent!”*).  
-- Simple and clean home page with **Start** and **Settings** buttons.  
-  - *Start*: launches a quick quiz with 5 random questions.  
-  - *Settings*: coming soon.
+Choose from various categories to play quizzes.
 
----
+Displays results showing how many answers were correct and incorrect.
 
-## 🛠 Built With
+Provides short feedback comments (e.g., “Not bad!”, “Excellent!”).
 
-- **Language:** Java  
-- **IDE:** Android Studio  
+Clean home page with Start, Settings.
 
----
+Settings: change app preferences and language (partial support).
 
-## 🚧 Current Status
+Categories: choose a category to play (WIP).
 
-Project just started — currently includes the home page and a test quiz example.
+🛠 Built With
 
----
+Languages: Java, Kotlin
 
-## 👥 Contributors
- 
-- **ANASS-elma**  
-- **HAMZAkhay-i**
-- **ABOUTALIB ABDERRAHMANE** "Moorix101"
+Game Engines / Tools: Android Studio, Flutter (for experiments)
 
----
+🚧 Current Status
 
-## 🚀 Future Plans
+Pre-release version: v1.0-beta
 
-- Add more quiz categories and difficulty levels.  
-- Implement **hints**, **score tracking**, and **leaderboards**.  
-- Improve UI and add settings customization.  
+Fully playable: Gaming & Sports (Easy level)
 
----
+Known issues: some text may not update correctly when switching Arabic ↔ English
 
-## 📄 License
+WIP: Other categories, difficulty levels, and full language handling
 
-This project is for educational and collaborative purposes.  
+🌱 Future Plans
+
+Finish all levels in all categories
+
+Improve language handling and add French support
+
+Add hints, scoring, and leaderboards
+
+Polish UI and animations
+
+👥 Contributors
+
+ANASS-elma
+
+HAMZAkhay-i
+
+ABOUTALIB ABDERRAHMANE “Moorix101”
+
+📄 License
+
+This project is for educational and collaborative purposes.
 All rights reserved by the contributors.
