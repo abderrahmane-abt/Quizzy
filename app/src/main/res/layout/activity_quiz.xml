@@ -4,15 +4,15 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#EF988FAB"
+    android:background="#E8EAF6"
     tools:context=".QuizActivity">
 
     <androidx.cardview.widget.CardView
         android:id="@+id/headerCard"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="40dp"
-        app:cardBackgroundColor="#667eea"
+        android:layout_marginTop="32dp"
+        app:cardBackgroundColor="#FF5722"
         app:cardCornerRadius="12dp"
         app:cardElevation="8dp"
         app:layout_constraintEnd_toEndOf="parent"
@@ -23,15 +23,14 @@
             android:id="@+id/questionCounter"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:paddingStart="16dp"
-            android:paddingTop="8dp"
-            android:paddingEnd="16dp"
-            android:paddingBottom="8dp"
+            android:paddingStart="20dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="10dp"
             android:textColor="#FFFFFF"
             android:textSize="18sp"
             android:textStyle="bold"
-            tools:text="Question 1/5" />
-
+            tools:text="Question 1/20" />
     </androidx.cardview.widget.CardView>
 
     <ScrollView
@@ -51,69 +50,76 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:paddingStart="16dp"
-            android:paddingEnd="16dp">
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp">
 
             <androidx.cardview.widget.CardView
+                android:id="@+id/questionImageCard"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                app:cardBackgroundColor="#FFFFFF"
                 app:cardCornerRadius="20dp"
-                app:cardElevation="6dp"
-                app:cardBackgroundColor="#FFFFFF"> <ImageView
-                android:id="@+id/questionImage"
-                android:layout_width="match_parent"
-                android:layout_height="180dp"
-                android:contentDescription="Question Image"
-                android:scaleType="fitCenter"
-                tools:src="@drawable/france" />
+                app:cardElevation="6dp">
+                <ImageView
+                    android:id="@+id/questionImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="180dp"
+                    android:contentDescription="@string/question_image_desc"
+                    android:scaleType="centerCrop"
+                    tools:src="@drawable/mario" />
             </androidx.cardview.widget.CardView>
 
             <androidx.cardview.widget.CardView
                 android:layout_width="match_parent"
-                android:layout_height="130dp"
-                android:layout_marginTop="16dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:minHeight="140dp"
                 app:cardBackgroundColor="#FFFFFF"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="6dp">
+
                 <LinearLayout
                     android:layout_width="match_parent"
-                    android:layout_height="match_parent"
+                    android:layout_height="wrap_content"
                     android:orientation="vertical"
                     android:padding="20dp">
+
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginBottom="8dp"
+                        android:layout_marginBottom="12dp"
                         android:letterSpacing="0.1"
-                        android:text="QUESTION"
+                        android:text="@string/question_label"
                         android:textColor="#6200EE"
                         android:textSize="12sp"
                         android:textStyle="bold" />
+
                     <TextView
                         android:id="@+id/questionText"
                         android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:gravity="center_vertical"
+                        android:layout_height="wrap_content"
                         android:lineSpacingExtra="6dp"
                         android:textColor="#1A1A1A"
-                        android:textSize="20sp"
+                        android:textSize="18sp"
                         android:textStyle="bold"
-                        tools:text="What is the capital of France?" />
+                        tools:text="This is a much longer question that will definitely need to wrap onto multiple lines to fit correctly inside the card." />
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
             <androidx.cardview.widget.CardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
+                android:layout_marginTop="20dp"
                 app:cardBackgroundColor="#FFFFFF"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="6dp">
+
                 <RadioGroup
                     android:id="@+id/optionsGroup"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="12dp">
+
                     <RadioButton
                         android:id="@+id/option1"
                         android:layout_width="match_parent"
@@ -125,6 +131,7 @@
                         android:textColor="#333333"
                         android:textSize="16sp"
                         tools:text="Option 1" />
+
                     <RadioButton
                         android:id="@+id/option2"
                         android:layout_width="match_parent"
@@ -136,6 +143,7 @@
                         android:textColor="#333333"
                         android:textSize="16sp"
                         tools:text="Option 2" />
+
                     <RadioButton
                         android:id="@+id/option3"
                         android:layout_width="match_parent"
@@ -147,10 +155,12 @@
                         android:textColor="#333333"
                         android:textSize="16sp"
                         tools:text="Option 3" />
+
                     <RadioButton
                         android:id="@+id/option4"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
+                        android:layout_marginBottom="0dp"
                         android:background="#F5F5F5"
                         android:buttonTint="#6200EE"
                         android:padding="16dp"
@@ -171,30 +181,33 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent">
+
         <Button
             android:id="@+id/prevBtn"
             android:layout_width="0dp"
             android:layout_height="58dp"
             android:layout_marginEnd="8dp"
             android:layout_weight="1"
-            android:backgroundTint="#3F5F45"
-            android:text="← السابق"
+            android:backgroundTint="#4A148C"
+            android:text="@string/prev_button"
             android:textColor="#FFFFFF"
             android:textSize="16sp"
             android:textStyle="bold"
             app:cornerRadius="12dp" />
+
         <Button
             android:id="@+id/nextBtn"
             android:layout_width="0dp"
             android:layout_height="58dp"
             android:layout_marginStart="8dp"
             android:layout_weight="1"
-            android:backgroundTint="#68AD6B"
-            android:text="التالي →"
+            android:backgroundTint="#4CAF50"
+            android:text="@string/next_button"
             android:textColor="#FFFFFF"
             android:textSize="16sp"
             android:textStyle="bold"
             app:cornerRadius="12dp" />
+
         <Button
             android:id="@+id/submitBtn"
             android:layout_width="0dp"
@@ -202,7 +215,7 @@
             android:layout_marginStart="8dp"
             android:layout_weight="1"
             android:backgroundTint="#4CAF50"
-            android:text="تم ✓"
+            android:text="@string/submit_button"
             android:textColor="#FFFFFF"
             android:textSize="16sp"
             android:textStyle="bold"

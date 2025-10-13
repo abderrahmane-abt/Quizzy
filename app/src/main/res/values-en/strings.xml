@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Quizzyy</string>
+
+    <!-- Main Activity -->
+    <string name="start_quiz">Start</string>
+    <string name="settings">Settings</string>
+
+    <!-- Settings Activity -->
+    <string name="settings_title">Settings</string>
+    <string name="language_label">Choose Language</string>
+    <string name="arabic">العربية</string>
+    <string name="english">English</string>
+    <string name="save_button">Save</string>
+    <string name="back_button">Back</string>
+    <string name="question_label">QUESTION</string>
+    <string name="question_image_desc">Question Image</string>
+    <string name="prev_button"> PREV</string>
+    <string name="next_button">NEXT </string>
+    <string name="submit_button">SUBMIT ✓</string>
+    <string name="result_icon_desc">Result Icon</string>
+    <string name="quiz_complete_title">Quiz Complete!</string>
+    <string name="your_score_label">YOUR SCORE</string>
+    <string name="correct_label">Correct</string>
+    <string name="wrong_label">Wrong</string>
+    <string name="retry_button">Retry Quiz</string>
+    <string name="home_button">Back to Home</string>
+    <string name="feedback_excellent">Excellent Work! 🎉</string>
+    <string name="feedback_good">Very Good 👍</string>
+    <string name="feedback_average">You can do better!</string>
+    <string name="category_title">Choose a Category</string>
+    <string name="category_sports">Sports</string>
+    <string name="category_gaming">Gaming</string>
+    <string name="category_arabic">Arabic</string>
+    <string name="category_geography">Geography</string>
+    <string name="category_maths">Maths</string>
+    <string name="category_islam">Islam</string>
+
+    <string name="difficulty_title">Choose Difficulty</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_hard">Hard</string>
+
+    <!-- Add your other quiz strings here -->
+</resources>

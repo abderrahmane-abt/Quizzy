@@ -1,3 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- App Name -->
     <string name="app_name">Quizzyy</string>
+
+    <!-- Main Activity -->
+    <string name="start_quiz">ابدأ</string>
+    <string name="settings">الإعدادات</string>
+
+    <!-- Settings Activity -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="language_label">اختر اللغة</string>
+    <string name="arabic">العربية</string>
+    <string name="english">English</string>
+    <string name="save_button">حفظ</string>
+    <string name="back_button">رجوع</string>
+    <string name="question_label">السؤال</string>
+    <string name="question_image_desc">صورة السؤال</string>
+    <string name="prev_button"> السابق</string>
+    <string name="next_button">التالي </string>
+    <string name="submit_button">تم ✓</string>
+    <string name="result_icon_desc">أيقونة النتيجة</string>
+    <string name="quiz_complete_title">اكتمل الاختبار!</string>
+    <string name="your_score_label">نتيجتك</string>
+    <string name="correct_label">صحيح</string>
+    <string name="wrong_label">خطأ</string>
+    <string name="retry_button">إعادة المحاولة</string>
+    <string name="home_button">الصفحة الرئيسية</string>
+    <string name="feedback_excellent">عمل رائع! 🎉</string>
+    <string name="feedback_good">جيد جداً 👍</string>
+    <string name="feedback_average">يمكنك فعل ما هو أفضل!</string>
+    <string name="category_title">اختر فئة</string>
+    <string name="category_sports">رياضة</string>
+    <string name="category_gaming">ألعاب</string>
+    <string name="category_arabic">لغة عربية</string>
+    <string name="category_geography">جغرافيا</string>
+    <string name="category_maths">رياضيات</string>
+    <string name="category_islam">إسلام</string>
+
+    <string name="difficulty_title">اختر الصعوبة</string>
+    <string name="difficulty_easy">سهل</string>
+    <string name="difficulty_medium">متوسط</string>
+    <string name="difficulty_hard">صعب</string>
+
+    <!-- Add your other quiz strings here -->
 </resources>
