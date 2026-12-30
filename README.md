@@ -1,62 +1,56 @@
-# 🧠 Quizzyy 🎮
+<div align="center">
+  <h1>Quizzy</h1>
+  <p><strong>Android Educational Quiz App Built with Java</strong></p>
 
-**Quizzyy** is a fun & educational quiz app where you can **challenge your brain** across multiple categories: **Maths**, **English**, **Arabic**, **Islamic Education**, **Gaming**, and **Sports**.
+  <p>
+    <strong>English</strong> ·
+    <a href="./README.ar.md">العربية</a>
+  </p>
 
-🟠 **Currently playable:** Only **Gaming & Sports (Easy level)** — everything else is **coming soon**!
-
----
-
-## 📱 Features ✨
-
-- 🏆 **Multiple Categories**: Gaming, Sports, and more!  
-- ✅ **Results & Feedback**: See how many answers you got right and get short feedback (e.g., *“Not bad!”*, *“Excellent!”*).  
-- 🎨 **Clean Orange-themed UI**: Easy to navigate and visually fun.  
-- ⚙️ **Home & Settings**:  
-  - *Start*: Choose a category to play (WIP)  
-  - *Settings*: Change app preferences and language (partial support)  
+  <p>
+    <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  </p>
+</div>
 
 ---
 
-## 🚧 Current Status ⚠️
+## Overview
 
-- Pre-release: **v1.0-beta**  
-- Fully playable: **Gaming & Sports (Easy level)**  
-- Known issues: Some text may not update correctly when switching **Arabic ↔ English**  
-- WIP: Other categories, difficulty levels, full language support  
+**Quizzy** is an educational Android quiz application featuring multiple planned categories: Maths, English, Arabic, Islamic Education, Gaming, and Sports. The current pre-release (`v1.0-beta`) includes fully playable **Gaming** and **Sports** quizzes at Easy difficulty.
 
----
-
-## 🌱 Future Plans 🚀
-
-- Finish all levels in all categories  
-- Improve language switching & add **French support**  
-- Add hints, scoring, and leaderboards  
-- Polish UI, animations, and gameplay experience  
+- **Download APK:** [Releases (v1.0-pre)](https://github.com/abderrahmane-abt/Quizzy/releases/tag/v1.0-pre)
 
 ---
 
-## 🛠 Built With 🛠
+## Key Features
 
-- **Languages:** Java  
-- **Tools:** Android Studio
-
----
-
-## 👥 Contributors 💡
-
-- **ANASS-elma**  
-- **HAMZAkhay-i**  
-- **ABOUTALIB ABDERRAHMANE** “Moorix101”  
+- **Multiple Categories:** Gaming and Sports playable now; Maths, English, Arabic, and Islamic Education planned.
+- **Score & Feedback:** Instant results summary after each quiz session.
+- **Settings & Localization:** Basic Arabic/English switching and user preferences.
 
 ---
 
-## 📥 Download APK
+## Current Status
 
-[![Download APK](https://img.shields.io/badge/Download-APK-orange?style=for-the-badge)](https://github.com/Moorix101/Quizzy/releases/tag/v1.0-pre)  
+- Pre-release: `v1.0-beta`
+- Playable: Gaming & Sports (Easy level)
+- Known issue: Some UI strings require an app restart when switching between Arabic and English.
 
 ---
 
-## 📄 License
+## Getting Started
 
-This project is for **educational and collaborative purposes**.  
-All rights reserved by the contributors.
+```bash
+git clone https://github.com/abderrahmane-abt/Quizzy.git
+cd Quizzy
+./gradlew assembleDebug
+```
+
+---
+
+## Contributors
+
+- **ANASS-elma**
+- **HAMZAkhay-i**
+- **Abderrahmane Aboutalib** (`abderrahmane-abt`)
